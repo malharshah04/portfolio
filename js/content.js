@@ -20,7 +20,7 @@ const SITE = {
   certificates: [],
 
   // The first line listed gives the project its colour.
-  lines: { web: "Web", ai: "AI and vision", hardware: "Hardware", desktop: "Desktop" },
+  lines: { web: "Web", ai: "AI and vision", hardware: "Hardware and networks", desktop: "Desktop" },
   projects: [
     { id: "skillex", name: "Skillex", lines: ["web"], image: "skillex",
       about: "Trade skills with people nearby. List what you can teach, find matches on a map, then talk in chat rooms and watch short courses.",
@@ -54,9 +54,27 @@ const SITE = {
     { id: "library", name: "Library in C", lines: ["desktop"],
       about: "A book manager that uses 8 data structures, 6 sorting methods and 3 ways to search.",
       tools: ["C"], code: "library-management-c" },
-    { id: "car-rental", name: "Car Rental", lines: ["desktop"],
+    { id: "car-rental", name: "Car Rental Desk", lines: ["desktop"],
       about: "Tracks cars, customers, rentals, returns and late fines for a rental agency.",
-      tools: ["Java", "MySQL"], code: "car-rental-management-java" }
+      tools: ["Java", "MySQL"], code: "car-rental-management-java" },
+    { id: "sevenfolds", name: "Sevenfolds", lines: ["web"],
+      about: "A new design for a Mumbai property company's website, with enquiries saved to Firebase.",
+      tools: ["JavaScript", "Firebase"], code: "7folds" },
+    { id: "fest", name: "College Fest", lines: ["web"],
+      about: "Three one-page designs for college events, from a neon theme to a Jurassic one.",
+      tools: ["HTML", "CSS", "JavaScript"], code: "college-fest-website" },
+    { id: "taxi", name: "Taxi Booking", lines: ["web"],
+      about: "A taxi company's website with cars, services, booking and contact pages, set up on a ready-made template.",
+      tools: ["HTML", "CSS", "PHP"], code: "taxi-booking-website" },
+    { id: "car-web", name: "Car Rental Web", lines: ["web"],
+      about: "Customers pick and book a car, and admins manage cars, users and bookings. Based on an open-source project.",
+      tools: ["PHP", "MySQL"], code: "car-rental-website-php" },
+    { id: "travel", name: "Travel Agency", lines: ["desktop"],
+      about: "A desktop program where travellers explore destinations and book hotels and holiday packages.",
+      tools: ["Java", "MySQL"], code: "travel-management-java" },
+    { id: "cisco", name: "Cisco Networks", lines: ["hardware"],
+      about: "Packet Tracer designs for connected college campuses, with scripts that capture and study traffic.",
+      tools: ["Cisco Packet Tracer", "Python"], code: "cisco-networking-project" }
   ],
 
   tools: {
