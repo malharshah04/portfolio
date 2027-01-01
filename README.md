@@ -49,6 +49,8 @@ Everything is in `js/content.js`.
 
 ## Credits
 
+**Designed and built by [Malhar Shah](https://github.com/malharshah04).**
+
 - Font: Figtree, SIL Open Font License, in `fonts/LICENSE.txt`
 - Tool icons: [skill-icons](https://github.com/tandpfun/skill-icons), MIT, in `images/icons/LICENSE.txt`
 

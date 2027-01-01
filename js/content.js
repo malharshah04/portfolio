@@ -33,7 +33,7 @@ const SITE = {
       about: "A car park seen from above: drag your car into a free bay, choose how long you stay and take the ticket. One bay can be a real one, watched by an ESP32 sensor.",
       tools: ["Next.js", "React", "TypeScript", "Firebase", "ESP32"], code: "smart-parking-app" },
     { id: "rail-games", name: "Rail Games", lines: ["web"], image: "rail",
-      about: "Four train games behind a wooden toy railway. Drive the train to a station, then run Mumbai's signals, lay rails between planets, drive a 3D engine or play a 1992 classic.",
+      about: "Four train games behind a wooden toy railway. I made the railway, the signal room and the planet puzzle; the 3D engine and the 1992 classic are my versions of open-source games.",
       tools: ["JavaScript", "React", "Three.js", "C++"],
       live: "https://malharshah04.github.io/rail-games/", code: "rail-games" },
     { id: "store", name: "Store Management", lines: ["desktop"], image: "store",
