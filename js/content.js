@@ -50,7 +50,7 @@ const SITE = {
       live: "https://malharshah04.github.io/gully-cricket-online/", code: "gully-cricket-online" },
     { id: "mumbai-local", name: "Mumbai Local Tycoon", lines: ["web"], image: "mumbai-local", alt: "A local train running through Mumbai, seen from beside the track",
       about: "Run four of Mumbai's local train lines in 3D: timetables, signals, rush-hour crowds and the monsoon. Then do the jobs yourself, from driving and guarding to repairing the track at night. In English, Hindi and Marathi.",
-      tools: ["JavaScript", "Three.js", "WebRTC", "Python"],
+      tools: ["JavaScript", "Three.js", "Cloudflare Workers", "SQLite"],
       live: "https://malharshah04.github.io/mumbai-local-tycoon/", code: "mumbai-local-tycoon" },
     { id: "store", name: "Store Management", lines: ["desktop"], image: "store",
       about: "A shop counter in the browser. Press a product and it rides the belt past the scanner while the bill prints. Managers look after stock, bills and staff.",
