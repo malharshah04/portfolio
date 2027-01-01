@@ -38,7 +38,7 @@ nav{display:flex;gap:24px}nav a{text-decoration:none;font-weight:500;padding:10p
 .dot{width:14px;height:14px;border-radius:50%;background:var(--c);flex:none}
 #cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:48px 32px}
 article{grid-column:span 2;border-top:10px solid var(--c);padding-top:16px;display:flex;flex-direction:column;gap:12px;scroll-margin-top:90px}
-article.pic{grid-column:span 3}
+article.pic{grid-column:span 3}article.pic.small{grid-column:span 2}
 article.pic img{aspect-ratio:16/9;object-fit:cover;object-position:top;width:100%;border-radius:6px;border:1px solid var(--rule)}
 article p{color:var(--soft)}article .tools{color:var(--ink);font-weight:600;font-size:15px}
 article .go{display:flex;gap:22px;margin-top:auto;font-weight:600}article .go a{padding:8px 0}
@@ -60,7 +60,7 @@ article:target h3,article.seen h3{text-decoration:underline;text-decoration-colo
 #mail{font-size:clamp(22px,3.6vw,42px);font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
 #links{display:flex;flex-wrap:wrap;gap:8px 26px;list-style:none;padding:0;margin-top:36px;font-weight:600}#links a{display:inline-block;padding:9px 0}
 #contact .end{font-size:16px;margin-top:48px}#contact :focus-visible{outline-color:#fff}
-@media(max-width:900px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}article,article.pic{grid-column:span 1}article.big{grid-column:1/-1}#about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){#cards{grid-template-columns:repeat(2,minmax(0,1fr))}article,article.pic,article.pic.small{grid-column:span 1}article.big{grid-column:1/-1}#about{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:700px){nav{display:none}#map .wide{display:none}#map .tall{display:block;max-width:380px}}
 @media(max-width:600px){#cards{grid-template-columns:minmax(0,1fr)}article.big{display:flex}article.big h3{font-size:25px;padding:0}.rows>div{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#map .train,#map .glass{display:none}}
