@@ -33,12 +33,12 @@
     ${line("desktop", "M50 350H660")}${line("hardware", "M660 210V350H808")}${line("ai", "M700 80L830 210L970 350H1160")}${line("web", track)}
     ${key(42, 52, "Web")}${key(42, 322, "Desktop")}${key(682, 286, "Hardware and networks")}${key(1166, 322, "AI and vision", true)}
     ${below("skillex", 95, 80)}${below("sevenfolds", 215, 80)}${below("fest", 345, 80)}${below("taxi", 482, 80)}${above("car-web", 1012, 80)}${below("rail-games", 1140, 80)}
-    ${stop("smart-parking", 660, 210, 640, 246, "end")}${stop("cybersentinel", 830, 210, 862, 217, "start")}
+    ${stop("smart-parking", 660, 210, 640, 246, "end")}${below("chess-kingdoms", 745, 210)}${stop("cybersentinel", 830, 210, 862, 217, "start")}
     ${stop("students", 700, 80, 726, 87, "start")}${below("blades", 975, 350)}${below("plates", 1130, 350)}
     ${below("store", 110, 350)}${above("library", 265, 350)}${below("car-rental", 398, 350)}${above("travel", 532, 350)}${below("parking-board", 660, 350)}${below("cisco", 808, 350)}
     <g><path class="train" d="M-36 -10H27Q38 -10 38 0T27 10H-36Z"/><path class="glass" d="M-29 -5h12v6h-12zM-11 -5h12v6h-12zM7 -5h12v6h-12z"/><animateMotion dur="16s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1;0;0" keyTimes="0;.46;.5;.96;1" path="${track}"/></g></svg>`;
   const X = { ai: 20, web: 46, hardware: 72, desktop: 98 };
-  const order = ["students", "blades", "plates", "cybersentinel", "skillex", "sevenfolds", "fest", "taxi", "car-web", "rail-games", "smart-parking", "cisco", "parking-board", "store", "library", "car-rental", "travel"];
+  const order = ["students", "blades", "plates", "cybersentinel", "skillex", "sevenfolds", "fest", "taxi", "car-web", "rail-games", "chess-kingdoms", "smart-parking", "cisco", "parking-board", "store", "library", "car-rental", "travel"];
   const joins = { "parking-board": ["hardware", "desktop"] };
   const rows = order.map((id, i) => {
     const on = (joins[id] || byId[id].lines).map((l) => X[l]), a = Math.min(...on), b = Math.max(...on), y = 24 + i * 50;
