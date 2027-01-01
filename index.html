@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malhar Shah</title>
+<meta name="claude:search" content="A personal portfolio website drawn as a metro map. Projects are stations on coloured lines for web, AI, hardware and desktop work. Visitors tap a station or filter to see a project, then find tools, links and contact details.">
+<meta name="description" content="Malhar Shah builds web apps, computer vision projects and hardware in Mumbai.">
+<meta property="og:title" content="Malhar Shah">
+<meta property="og:description" content="Web apps, computer vision projects and hardware from Mumbai.">
+<link rel="icon" href="images/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+<script>try{const t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <a class="brand" href="#top">Malhar Shah</a>
+  <nav id="nav" aria-label="Main"></nav>
+  <button id="theme" type="button">Dark</button>
+</header>
+<main id="main">
+  <section id="top">
+    <h1>Hi, I'm Malhar Shah. I build web apps, teach computers to see, and wire up hardware.</h1>
+    <p>From Mumbai. Every stop on this map is something I've built. Pick one.</p>
+    <div id="map"></div>
+  </section>
+  <section id="experience" hidden><h2>Experience</h2><div class="rows"></div></section>
+  <section id="projects">
+    <h2>Projects</h2>
+    <div id="filters" role="group" aria-label="Show projects by line"></div>
+    <div id="cards"></div>
+  </section>
+  <section id="hackathons" hidden><h2>Hackathons</h2><div class="rows"></div></section>
+  <section id="certificates" hidden><h2>Certificates</h2><div class="rows"></div></section>
+  <section id="about">
+    <div>
+      <h2>About me</h2>
+      <p>I like projects that leave the screen. A parking app is more useful when a sensor on the ground says the slot is free, and a model is more useful when it can measure a turbine blade from a drone.</p>
+      <p>I write the code and design the screens people use. Many of these projects began at Dwarkadas J. Sanghvi College of Engineering in Mumbai.</p>
+    </div>
+    <div id="tools"></div>
+    <img id="stats" alt="My GitHub activity and most used languages" width="900" height="270" loading="lazy">
+  </section>
+  <section id="contact">
+    <h2>Last stop. Let's talk.</h2>
+    <p>Have a project, a job or a question? Write to me.</p>
+    <p class="mail"><a id="mail"></a> <button id="copy" type="button">Copy address</button></p>
+    <ul id="links"></ul>
+    <p class="end">Made with love ❤️ by Malhar Shah</p>
+  </section>
+</main>
+<script src="js/content.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
