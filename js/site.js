@@ -1,5 +1,7 @@
 {
   const $ = (q) => document.querySelector(q);
+  // Links to other pages open in a new tab. Links inside this page don't.
+  const NEW = 'target="_blank" rel="noopener"';
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
   const repo = (name) => `https://github.com/malharshah04/${name}`;
   const byId = Object.fromEntries(SITE.projects.map((p) => [p.id, p]));
@@ -50,7 +52,7 @@
   $("#cards").innerHTML = SITE.projects.map((p, i) => `<article id="${p.id}" data-lines="${p.lines.join(" ")}" class="${p.image ? "pic" : ""}${i ? i > 4 ? " small" : "" : " big"}" style="--c:var(--${p.lines[0]})">
     ${p.image ? `<img src="images/${p.image}.webp" alt="${esc(p.alt || `Picture of ${p.name}`)}" loading="lazy">` : ""}
     <h3>${esc(p.name)}</h3><p>${esc(p.about)}</p><p class="tools">${p.tools.map(esc).join(", ")}</p>
-    <div class="go">${p.live ? `<a href="${esc(p.live)}">Open it</a>` : ""}<a href="${repo(p.code)}">See the code</a></div></article>`).join("");
+    <div class="go">${p.live ? `<a href="${esc(p.live)}" ${NEW}>Open it</a>` : ""}<a href="${repo(p.code)}" ${NEW}>See the code</a></div></article>`).join("");
   const filters = $("#filters");
   filters.innerHTML = `<button type="button" data-line="" aria-pressed="true">All</button>` + Object.entries(SITE.lines).map(([id, name]) =>
     `<button type="button" data-line="${id}" aria-pressed="false"><span class="dot" style="--c:var(--${id})"></span>${esc(name)}</button>`).join("");
@@ -80,7 +82,7 @@
   const list = (points) => points?.length ? `<ul>${points.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
   fill("experience", (e) => `<div><small>${esc(e.dates)}<br>${esc(e.place || "")}</small><div><h3>${esc(e.role)}, ${esc(e.company)}</h3>${list(e.points)}</div></div>`);
   fill("hackathons", (h) => `<div><small>${esc(h.date)}</small><div><h3>${esc(h.event)}: ${esc(h.result)}</h3><p>${esc(h.about || "")}</p></div></div>`);
-  fill("certificates", (c) => `<div><small>${esc(c.date)}</small><div><h3>${c.link ? `<a href="${esc(c.link)}">${esc(c.name)}</a>` : esc(c.name)}</h3><p>${esc(c.from)}</p></div></div>`);
+  fill("certificates", (c) => `<div><small>${esc(c.date)}</small><div><h3>${c.link ? `<a href="${esc(c.link)}" ${NEW}>${esc(c.name)}</a>` : esc(c.name)}</h3><p>${esc(c.from)}</p></div></div>`);
 
   /* Tools, GitHub card, contact, menu */
   $("#tools").innerHTML = Object.entries(SITE.tools).map(([group, all]) => `<div><h3>${esc(group)}</h3><ul>${all.map((t) => {
@@ -91,13 +93,13 @@
   stats.addEventListener("error", () => { stats.src = "images/stats.svg"; }, { once: true });
   stats.src = SITE.stats;
   const mail = $("#mail");
-  mail.textContent = SITE.email; mail.href = `mailto:${SITE.email}`;
+  mail.target = "_blank"; mail.textContent = SITE.email; mail.href = `mailto:${SITE.email}`;
   $("#copy").addEventListener("click", async (e) => {
     try { await navigator.clipboard.writeText(SITE.email); e.target.textContent = "Copied"; }
     catch { getSelection().selectAllChildren(mail); e.target.textContent = "Selected, now copy"; }
     setTimeout(() => { e.target.textContent = "Copy address"; }, 2500);
   });
-  $("#links").innerHTML = SITE.links.map(([name, url]) => `<li><a href="${esc(url)}">${esc(name)}</a></li>`).join("") + (SITE.resume ? `<li><a href="${esc(SITE.resume)}">Resume</a></li>` : "");
+  $("#links").innerHTML = SITE.links.map(([name, url]) => `<li><a href="${esc(url)}" ${NEW}>${esc(name)}</a></li>`).join("") + (SITE.resume ? `<li><a href="${esc(SITE.resume)}" ${NEW}>Resume</a></li>` : "");
   $("#nav").innerHTML = ["experience", "projects", "hackathons", "certificates", "about", "contact"].filter((id) => !$(`#${id}`).hidden)
-    .map((id) => `<a href="#${id}">${id[0].toUpperCase() + id.slice(1)}</a>`).join("") + (SITE.resume ? `<a href="${esc(SITE.resume)}">Resume</a>` : "");
+    .map((id) => `<a href="#${id}">${id[0].toUpperCase() + id.slice(1)}</a>`).join("") + (SITE.resume ? `<a href="${esc(SITE.resume)}" ${NEW}>Resume</a>` : "");
 }
