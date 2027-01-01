@@ -48,7 +48,7 @@
 
   /* Projects */
   $("#cards").innerHTML = SITE.projects.map((p, i) => `<article id="${p.id}" data-lines="${p.lines.join(" ")}" class="${p.image ? "pic" : ""}${i ? i > 4 ? " small" : "" : " big"}" style="--c:var(--${p.lines[0]})">
-    ${p.image ? `<img src="images/${p.image}.webp" alt="Picture of ${esc(p.name)}" loading="lazy">` : ""}
+    ${p.image ? `<img src="images/${p.image}.webp" alt="${esc(p.alt || `Picture of ${p.name}`)}" loading="lazy">` : ""}
     <h3>${esc(p.name)}</h3><p>${esc(p.about)}</p><p class="tools">${p.tools.map(esc).join(", ")}</p>
     <div class="go">${p.live ? `<a href="${esc(p.live)}">Open it</a>` : ""}<a href="${repo(p.code)}">See the code</a></div></article>`).join("");
   const filters = $("#filters");

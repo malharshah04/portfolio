@@ -48,7 +48,7 @@ const SITE = {
     { id: "students", name: "Student Predictor", lines: ["ai"], image: "students",
       about: "Predicts a final maths result from study habits, family background and lifestyle.",
       tools: ["Python", "scikit-learn"], code: "student-performance-predictor" },
-    { id: "parking-board", name: "Parking Board", lines: ["hardware"], image: "parking-board",
+    { id: "parking-board", name: "Parking Board", lines: ["hardware"], image: "parking-board", alt: "3D illustration of the parking board and its parts",
       about: "The circuit, PCB and firmware for a monitor that watches four parking slots.",
       tools: ["C++", "Arduino"], code: "smart-parking-hardware" },
     { id: "library", name: "Library in C", lines: ["desktop"], image: "library",
