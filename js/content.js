@@ -70,8 +70,8 @@ const SITE = {
       about: "Rent a car from a parking tower: tap one and the lift drives it out to you. Drag across free days, turn the key to pay, and the desk approves it.",
       tools: ["PHP", "MySQL", "JavaScript"], code: "car-rental-website-php" },
     { id: "travel", name: "Travel Agency", lines: ["desktop"], image: "travel",
-      about: "A desktop program where travellers explore destinations and book hotels and holiday packages.",
-      tools: ["Java", "MySQL"], code: "travel-management-java" },
+      about: "A Java desktop app that looks out of a train window at eight drawn places in India. Pick a ticket or a hotel, and every booking becomes a stamp in your passport.",
+      tools: ["Java", "Swing", "MySQL"], code: "travel-management-java" },
     { id: "cisco", name: "Cisco Networks", lines: ["hardware"], image: "cisco",
       about: "Packet Tracer designs for connected college campuses, with scripts that capture and study traffic.",
       tools: ["Cisco Packet Tracer", "Python"], code: "cisco-networking-project" }
