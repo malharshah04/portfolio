@@ -23,8 +23,8 @@ const SITE = {
   lines: { web: "Web", ai: "AI and vision", hardware: "Hardware and networks", desktop: "Desktop" },
   projects: [
     { id: "skillex", name: "Skillex", lines: ["web"], image: "skillex",
-      about: "Trade skills with people nearby. List what you can teach, find matches on a map, then talk in chat rooms and watch short courses.",
-      tools: ["React", "Express", "Firebase", "Leaflet"],
+      about: "Trade lessons instead of paying for them. Swipe through people nearby, lock in a trade, then chat or call in the browser and review each other.",
+      tools: ["React", "Express", "Firebase", "Socket.IO", "WebRTC"],
       live: "https://semester-6-project-frontend.vercel.app", code: "skillex-web" },
     { id: "cybersentinel", name: "CyberSentinel AI", lines: ["ai", "web"], image: "cybersentinel",
       about: "Checks links for phishing and network traffic for attacks, and explains the results in one dashboard.",
