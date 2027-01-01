@@ -61,7 +61,7 @@ const SITE = {
       about: "A new design for a Mumbai property company's website, with enquiries saved to Firebase.",
       tools: ["JavaScript", "Firebase"], code: "7folds" },
     { id: "fest", name: "College Fest", lines: ["web"], image: "fest",
-      about: "Three one-page designs for college events, from a neon theme to a Jurassic one.",
+      about: "Three one-page event websites: a neon wall you switch on with a cord, sand you brush off a dinosaur, and a landscape where you drag the sun.",
       tools: ["HTML", "CSS", "JavaScript"], code: "college-fest-website" },
     { id: "taxi", name: "Taxi Booking", lines: ["web"], image: "taxi",
       about: "A taxi company's website with cars, services, booking and contact pages, set up on a ready-made template.",
