@@ -2,7 +2,7 @@
 // A section with an empty list ([]) stays hidden until you add something.
 const SITE = {
   email: "shahmalhar3@gmail.com",
-  resume: "", // put resume.pdf in the main folder, then write "resume.pdf" here
+  resume: "resume.pdf", // replace resume.pdf in the main folder to update it; "" hides the link
   links: [
     ["GitHub", "https://github.com/malharshah04"],
     ["LinkedIn", "https://www.linkedin.com/in/shahmalhar/"],

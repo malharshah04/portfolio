@@ -29,7 +29,7 @@ Everything is in `js/content.js`.
 | To change | Edit |
 | --- | --- |
 | Email and social links | `email`, `links` |
-| Resume | Put `resume.pdf` in the main folder and set `resume: "resume.pdf"` |
+| Resume | Replace `resume.pdf` in the main folder. The link opens in a new window |
 | Work, hackathons, certificates | `experience`, `hackathons`, `certificates`. Each section appears once its list has something in it. |
 | Projects | `projects`. Pictures go in `images/` as `.webp` files. |
 | Stations on the map | The map section of `js/site.js` |
