@@ -51,7 +51,6 @@ Everything is in `js/content.js`.
 
 - Font: Figtree, SIL Open Font License, in `fonts/LICENSE.txt`
 - Tool icons: [skill-icons](https://github.com/tandpfun/skill-icons), MIT, in `images/icons/LICENSE.txt`
-- Rail Games picture: Bharat Rail Simulator by [Nibedan Pati and contributors](https://github.com/Heisenberg300604/bharat-rail-simulator), MIT
 
 ---
 
